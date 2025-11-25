@@ -22,5 +22,8 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path('signup/',signup,name='signup'),
     path('login/',login,name='login'),
-    
+    path('todos/',todos,name='todos'),
+    path('edit_todo/<int:si_no>',edit_todo,name='edit_todo'),
+    path('delete_todo/<int:si_no>',delete_todo,name='delete_todo'),
+    path('signout/',signout,name='signout')
 ]
