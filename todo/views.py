@@ -16,11 +16,11 @@ def signup(request):
         print(fnm,email,pwd)
         my_user = User.objects.create_user(fnm,email,pwd)
         my_user.save()
-        return redirect('/login')
+        return redirect('/loginn')
     return render(request,'signup.html')
 
 
-def login(request):
+def loginn(request):
     if request.method == "POST":
         fnm = request.POST.get('fnm')
         pwd = request.POST.get('pwd')
@@ -30,11 +30,11 @@ def login(request):
             auth_login(request,userr)
             return redirect('/todos')
         else:
-            return redirect('/login')
+            return redirect('/loginn')
     return render(request,'login.html')
 
 
-@login_required(login_url='/login')
+@login_required(login_url='/loginn')
 def todos(request):
     if request.method == "POST":
         title = request.POST.get('title')
@@ -49,7 +49,7 @@ def todos(request):
     return render(request,'todos.html',{'display':display})
 
 
-@login_required(login_url='/login')
+@login_required(login_url='/loginn')
 def edit_todo(request,si_no):
     if request.method == "POST":
         title = request.POST.get('title')
@@ -73,4 +73,4 @@ def delete_todo(request,si_no):
 
 def signout(request):
     logout(request)
-    return redirect('/login')
+    return redirect('/loginn')
