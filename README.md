@@ -1,0 +1,4 @@
+<h1>Todo App</h1>
+<center>This project is a simple and effective Django-based To-Do Application that allows users to sign up, log in, and manage their daily tasks. Each user can create, edit, and delete their own tasks, and the application ensures that every task is linked only to the logged-in user. The app also uses Django’s authentication system to securely handle user login, logout, and session management.
+
+The project includes essential features such as user registration, login, logout, adding tasks, editing tasks, deleting tasks, and displaying tasks in descending order based on creation date. All task-related pages are protected using Django’s login_required decorator, ensuring that only authenticated users can view or modify their tasks. The application also uses clean, minimal HTML templates to keep the interface simple and user-friendly.</center>
